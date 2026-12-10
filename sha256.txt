@@ -1,5 +1,5 @@
 version=20261210_1
-seq=2612101217
+seq=2612101224
 url=https://ghproxy.net/https://github.com/duskchen/DreadKiller/releases/download/v20261210_1/libmain.so|https://gh-proxy.com/https://github.com/duskchen/DreadKiller/releases/download/v20261210_1/libmain.so|https://github.com/duskchen/DreadKiller/releases/download/v20261210_1/libmain.so
 zipurl=https://ghproxy.net/https://github.com/duskchen/DreadKiller/releases/download/v20261210_1/libmain.zip|https://gh-proxy.com/https://github.com/duskchen/DreadKiller/releases/download/v20261210_1/libmain.zip|https://github.com/duskchen/DreadKiller/releases/download/v20261210_1/libmain.zip
 
